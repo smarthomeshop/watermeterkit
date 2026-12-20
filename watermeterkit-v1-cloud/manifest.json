@@ -2,7 +2,7 @@
   "chipFamily": "ESP8266",
   "ota": {
     "path": "watermeterkit-esp8266.ota.bin",
-    "md5": "61317e80b8617e6fde3484f6252e3446"
+    "md5": "d1c58aef47cae1ef6a761d2cb7796ac0"
   },
   "parts": [
     {

@@ -1,6 +1,6 @@
 {
   "name": "WaterMeterKit V3 Cloud",
-  "version": "2.14",
+  "version": "2.15",
   "home_assistant_domain": "esphome",
   "new_install_skip_erase": false,
   "builds": [
@@ -8,7 +8,7 @@
       "chipFamily": "ESP32-C6",
       "ota": {
         "path": "watermeterkit-v3-cloud/watermeterkit-esp32c6.ota.bin",
-        "md5": "3dec869333751888a498db10d1fd0b35"
+        "md5": "9fadd7e22c4ae761c02069cbeda83fb1"
       },
       "parts": [
         {

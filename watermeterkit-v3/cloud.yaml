@@ -244,6 +244,12 @@ script:
             if (id(sensor_water_meter_total).has_state() && !isnan(id(sensor_water_meter_total).state)) {
               root["water_total_m3"] = id(sensor_water_meter_total).state;
             }
+            if (id(sensor_temperature).has_state() && !isnan(id(sensor_temperature).state)) {
+              root["temperature_c"] = id(sensor_temperature).state;
+            }
+            if (id(sensor_humidity).has_state() && !isnan(id(sensor_humidity).state)) {
+              root["humidity_pct"] = id(sensor_humidity).state;
+            }
             if (id(cpu_temperature).has_state() && !isnan(id(cpu_temperature).state)) {
               root["cpu_temperature_c"] = id(cpu_temperature).state;
             }

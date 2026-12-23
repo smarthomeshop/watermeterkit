@@ -6,7 +6,8 @@ This changelog starts on 2026-04-01. Earlier firmware versions existed before th
 
 ## [Unreleased]
 
-- Add customer-facing changes here before the next release is published.
+- Send the measured temperature and humidity to the SmartHomeShop.io app, so
+  they show on the device page next to the water use.
 
 ## [WaterMeterKit V3 2.14] - 2026-11-02
 
